@@ -107,7 +107,7 @@
 
 ## 🔎 Veille technologique
 
-*À compléter : sujet suivi, sources (ANSSI, CERT-FR, blogs techniques) et outil de veille.*
+Hardware 
 
 ## 🌍 Langues
 
