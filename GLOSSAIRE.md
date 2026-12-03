@@ -12,6 +12,7 @@ Ce glossaire explique simplement les termes utilisés dans mon portfolio et dans
 - [Gestion de parc et supervision](#gestion-de-parc-et-supervision)
 - [Sécurité](#sécurité)
 - [Outils et DevOps](#outils-et-devops)
+- [Développement web](#développement-web)
 - [Formations](#formations)
 
 ## Réseau
@@ -130,11 +131,26 @@ Ce glossaire explique simplement les termes utilisés dans mon portfolio et dans
 | **Dépôt (repository)** | Dossier d'un projet suivi par Git, avec tout son historique. |
 | **DevOps** | Démarche qui rapproche les développeurs (Dev) et les administrateurs (Ops) pour livrer plus vite et plus fiablement, notamment grâce à l'automatisation. |
 
+## Développement web
+
+| Terme | Explication |
+| --- | --- |
+| **HTML** | Langage qui décrit la structure d'une page web : titres, paragraphes, images, boutons. |
+| **CSS** | Langage qui gère l'apparence d'une page web : couleurs, tailles, mise en page. |
+| **DOM** | Représentation de la page web que JavaScript peut lire et modifier pour changer l'affichage sans recharger la page. |
+| **`fetch`** | Fonction JavaScript qui récupère des données (par exemple un fichier JSON) depuis un serveur. |
+| **Responsive** | Page qui s'adapte à la taille de l'écran : ordinateur, tablette ou téléphone. |
+| **Accessibilité numérique** | Faire en sorte qu'un site soit utilisable par tous, y compris les personnes en situation de handicap : navigation au clavier, contrastes, lecture d'écran. |
+| **GitHub Pages** | Service gratuit de GitHub qui met en ligne un site web directement depuis un dépôt. |
+| **Hackathon** | Compétition où des équipes développent un projet informatique en un temps très court. |
+| **Nuit de l'Info** | Hackathon national étudiant organisé chaque année en France, du premier jeudi de décembre au lendemain matin. |
+
 ## Formations
 
 | Terme | Explication |
 | --- | --- |
 | **BTS SIO** | Brevet de technicien supérieur « Services Informatiques aux Organisations » (Bac+2). |
+| **Option SLAM** | « Solutions Logicielles et Applications Métiers » : l'option du BTS SIO tournée vers le développement d'applications. |
 | **Option SISR** | « Solutions d'Infrastructure, Systèmes et Réseaux » : l'option du BTS SIO tournée vers l'administration réseau et système. |
 | **Bac pro SN option RISC** | Bac professionnel « Systèmes Numériques », option « Réseaux Informatiques et Systèmes Communicants ». |
 | **Alternance** | Formation qui alterne périodes à l'école et périodes en entreprise. |

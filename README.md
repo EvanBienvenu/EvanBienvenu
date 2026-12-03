@@ -44,6 +44,12 @@
 | [⚙️ Automatisation des comptes utilisateurs](https://github.com/EvanBienvenu/automatisation-comptes-utilisateurs) | Scripts Bash et PowerShell de création de comptes à partir d'un CSV |
 | [🐳 Docker et MySQL](https://github.com/EvanBienvenu/docker-mysql) | Base de données MySQL déployée dans un conteneur avec Docker Compose |
 
+#### Développement web (projet SLAM)
+
+| Projet | Ce que j'ai mis en place |
+| --- | --- |
+| [🦎 Fiche produit Caméléon](https://github.com/EvanBienvenu/fiche-cameleon) · [démo en ligne](https://evanbienvenu.github.io/fiche-cameleon/) | Défi Decathlon de la Nuit de l'Info 2026, en équipe : une fiche produit en HTML, CSS et JavaScript qui change d'interface selon l'article (chaussettes ou vélo gravel). Guide des tailles, mode débutant / expert, accessibilité, salle de musée 2006 → 2046, déploiement sur GitHub Pages |
+
 ## 🧰 Compétences
 
 > Ce que je **sais faire**. Les compétences réseau sont détaillées dans mes **[fiches de synthèse](https://github.com/EvanBienvenu/competences-reseau)** : principe, commandes, vérifications et erreurs à éviter.
@@ -60,6 +66,7 @@
 | **Supervision** | Centreon : intégration d'hôtes, alertes, métriques | |
 | **Sécurité système** | Durcissement Linux (ANSSI), gestion des droits, pare-feu iptables et nftables | |
 | **Scripting** | Bash, PowerShell, Python : comptes utilisateurs, API REST, vérification SHA-256 | |
+| **Développement web** | Bases de HTML, CSS et JavaScript (DOM, `fetch`, JSON), accessibilité, déploiement sur GitHub Pages | [Projet](https://github.com/EvanBienvenu/fiche-cameleon) |
 | **Dépannage** | Méthode couche par couche (modèle OSI), tests de proche en proche | [Méthode](https://github.com/EvanBienvenu/competences-reseau#méthode-de-dépannage-que-japplique) |
 
 #### Outils et technologies
@@ -76,14 +83,24 @@
 ![Bash](https://img.shields.io/badge/Bash-121011?style=for-the-badge&logo=gnu-bash&logoColor=white)
 ![PowerShell](https://img.shields.io/badge/PowerShell-5391FE?style=for-the-badge&logo=powershell&logoColor=white)
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
 ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
 ![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
 ![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
+![GitHub Pages](https://img.shields.io/badge/GitHub_Pages-222222?style=for-the-badge&logo=githubpages&logoColor=white)
 
 ## 💼 Expériences
+
+### Nuit de l'Info 2026 : défi Decathlon Digital (3 et 4 décembre 2026)
+
+- Hackathon national d'une nuit (de 16h39 à 8h01), en équipe
+- Défi « Description produit Caméléon » proposé par Decathlon Digital
+- Développement d'une fiche produit adaptative en HTML, CSS et JavaScript, mise en ligne sur GitHub Pages
+- Intégration du thème national 2026 (le Musée) et de fonctions d'accessibilité : navigation au clavier, mode épuré, lecture audio
 
 ### Stage au laboratoire G-SCOP, Grenoble (année scolaire 2025-2026)
 
