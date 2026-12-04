@@ -43,6 +43,7 @@
 | --- | --- |
 | [⚙️ Automatisation des comptes utilisateurs](https://github.com/EvanBienvenu/automatisation-comptes-utilisateurs) | Scripts Bash et PowerShell de création de comptes à partir d'un CSV |
 | [🐳 Docker et MySQL](https://github.com/EvanBienvenu/docker-mysql) | Base de données MySQL déployée dans un conteneur avec Docker Compose |
+| [🏗️ Homelab DevOps](https://github.com/EvanBienvenu/Homelab) | Projet personnel en cours : API FastAPI déployée par Ansible dans des conteneurs Incus, conteneurs créés en code avec OpenTofu, reconstruction complète de l'infrastructure en une commande |
 
 #### Développement web (projet SLAM)
 
@@ -62,6 +63,7 @@
 | **Sécurité réseau** | ACL standard et étendues, port security, DHCP snooping, BPDU Guard | [ACL](https://github.com/EvanBienvenu/competences-reseau/blob/main/06-acl.md) · [Commutateur](https://github.com/EvanBienvenu/competences-reseau/blob/main/07-securisation-commutateur.md) |
 | **Automatisation réseau** | SDN, API REST, jetons d'authentification, Python `requests` | [Fiche](https://github.com/EvanBienvenu/competences-reseau/blob/main/08-sdn-api-rest.md) |
 | **Systèmes** | Windows Server 2022, Active Directory (AD DS, OU, GPO), Linux Debian/Ubuntu, SSH, machines virtuelles | |
+| **Infrastructure as Code** | Ansible (playbooks, templates Jinja2, handlers, idempotence), OpenTofu (bases : plan, apply, destroy), conteneurs système Incus | [Projet](https://github.com/EvanBienvenu/Homelab) |
 | **Gestion de parc** | GLPI (inventaire par agent, tickets), WAPT (packaging et déploiement multi-OS) | |
 | **Supervision** | Centreon : intégration d'hôtes, alertes, métriques | |
 | **Sécurité système** | Durcissement Linux (ANSSI), gestion des droits, pare-feu iptables et nftables | |
@@ -88,6 +90,9 @@
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
 ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
+![Ansible](https://img.shields.io/badge/Ansible-EE0000?style=for-the-badge&logo=ansible&logoColor=white)
+![OpenTofu](https://img.shields.io/badge/OpenTofu-FFDA18?style=for-the-badge&logo=opentofu&logoColor=black)
+![Incus](https://img.shields.io/badge/Incus-333333?style=for-the-badge)
 ![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
 ![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
