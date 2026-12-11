@@ -43,7 +43,7 @@
 | --- | --- |
 | [⚙️ Automatisation des comptes utilisateurs](https://github.com/EvanBienvenu/automatisation-comptes-utilisateurs) | Scripts Bash et PowerShell de création de comptes à partir d'un CSV |
 | [🐳 Docker et MySQL](https://github.com/EvanBienvenu/docker-mysql) | Base de données MySQL déployée dans un conteneur avec Docker Compose |
-| [🏗️ Homelab DevOps](https://github.com/EvanBienvenu/Homelab) | Projet personnel en cours : API FastAPI déployée par Ansible dans des conteneurs Incus, conteneurs créés en code avec OpenTofu, reconstruction complète de l'infrastructure en une commande |
+| [🏗️ Homelab DevOps](https://github.com/EvanBienvenu/Homelab) | Projet personnel en cours : API FastAPI testée avec pytest et déployée par Ansible comme service systemd dans un conteneur Incus, reconstruction complète du conteneur en une commande, premiers conteneurs créés en code avec OpenTofu |
 
 #### Développement web (projet SLAM)
 
@@ -61,13 +61,13 @@
 | **Commutation** | VLAN, trunk 802.1Q, routage inter-VLAN (router-on-a-stick, SVI) | [Fiche](https://github.com/EvanBienvenu/competences-reseau/blob/main/03-vlan-intervlan.md) |
 | **Services réseau** | DHCP et relais DHCP, DNS, NAT/PAT | [DHCP](https://github.com/EvanBienvenu/competences-reseau/blob/main/04-dhcp.md) · [NAT](https://github.com/EvanBienvenu/competences-reseau/blob/main/05-nat-pat.md) |
 | **Sécurité réseau** | ACL standard et étendues, port security, DHCP snooping, BPDU Guard | [ACL](https://github.com/EvanBienvenu/competences-reseau/blob/main/06-acl.md) · [Commutateur](https://github.com/EvanBienvenu/competences-reseau/blob/main/07-securisation-commutateur.md) |
-| **Automatisation réseau** | SDN, API REST, jetons d'authentification, Python `requests` | [Fiche](https://github.com/EvanBienvenu/competences-reseau/blob/main/08-sdn-api-rest.md) |
+| **Automatisation réseau** | SDN, API REST, jetons d'authentification, tests avec Postman | [Fiche](https://github.com/EvanBienvenu/competences-reseau/blob/main/08-sdn-api-rest.md) |
 | **Systèmes** | Windows Server 2022, Active Directory (AD DS, OU, GPO), Linux Debian/Ubuntu, SSH, machines virtuelles | |
 | **Infrastructure as Code** | Ansible (playbooks, templates Jinja2, handlers, idempotence), OpenTofu (bases : plan, apply, destroy), conteneurs système Incus | [Projet](https://github.com/EvanBienvenu/Homelab) |
 | **Gestion de parc** | GLPI (inventaire par agent, tickets), WAPT (packaging et déploiement multi-OS) | |
 | **Supervision** | Centreon : intégration d'hôtes, alertes, métriques | |
 | **Sécurité système** | Durcissement Linux (ANSSI), gestion des droits, pare-feu iptables et nftables | |
-| **Scripting** | Bash, PowerShell, Python : comptes utilisateurs, API REST, vérification SHA-256 | |
+| **Scripting** | Bash, PowerShell : comptes utilisateurs, API REST, vérification SHA-256, sauvegardes et contrôles système | |
 | **Développement web** | Bases de HTML, CSS et JavaScript (DOM, `fetch`, JSON), accessibilité, déploiement sur GitHub Pages | [Projet](https://github.com/EvanBienvenu/fiche-cameleon) |
 | **Dépannage** | Méthode couche par couche (modèle OSI), tests de proche en proche | [Méthode](https://github.com/EvanBienvenu/competences-reseau#méthode-de-dépannage-que-japplique) |
 
@@ -84,7 +84,6 @@
 ![Centreon](https://img.shields.io/badge/Centreon-6CC24A?style=for-the-badge)
 ![Bash](https://img.shields.io/badge/Bash-121011?style=for-the-badge&logo=gnu-bash&logoColor=white)
 ![PowerShell](https://img.shields.io/badge/PowerShell-5391FE?style=for-the-badge&logo=powershell&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
 ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
 ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
@@ -100,12 +99,16 @@
 
 ## 💼 Expériences
 
-### Nuit de l'Info 2026 : défi Decathlon Digital (3 et 4 décembre 2026)
+### Alternance au laboratoire G-SCOP, Grenoble (année scolaire 2026-2027, en cours)
 
-- Hackathon national d'une nuit (de 16h39 à 8h01), en équipe
-- Défi « Description produit Caméléon » proposé par Decathlon Digital
-- Développement d'une fiche produit adaptative en HTML, CSS et JavaScript, mise en ligne sur GitHub Pages
-- Intégration du thème national 2026 (le Musée) et de fonctions d'accessibilité : navigation au clavier, mode épuré, lecture audio
+- Mises à jour du serveur WAPT du laboratoire et préparation de la migration de WAPT 2.6 vers 2.7
+- Agrandissement de la partition d'un serveur Linux pour y installer GLPI, testé d'abord sur une machine virtuelle
+- Étude du remplacement du wiki interne de l'équipe (DokuWiki) : comparaison d'outils, puis maquette Wiki.js sur une VM Debian avec reprise du contenu
+
+### Nuit de l'Info 2026 : défi Decathlon Digital (décembre 2026)
+
+- Hackathon national d'une nuit, en équipe, sur le défi « Description produit Caméléon » de Decathlon Digital
+- Fiche produit adaptative en HTML, CSS et JavaScript, mise en ligne sur GitHub Pages, avec des fonctions d'accessibilité (navigation au clavier, mode épuré, lecture audio)
 
 ### Stage au laboratoire G-SCOP, Grenoble (année scolaire 2025-2026)
 
@@ -126,10 +129,6 @@
 - **BTS SIO option SISR** (Solutions d'Infrastructure, Systèmes et Réseaux), en cours
 - **Bac professionnel SN option RISC** (Réseaux Informatiques et Systèmes Communicants), obtenu en 2025
 - **Objectif** : Bac+3 orienté DevOps
-
-## 🔎 Veille technologique
-
-Hardware 
 
 ## 🌍 Langues
 

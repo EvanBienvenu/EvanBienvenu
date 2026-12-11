@@ -130,6 +130,19 @@ Ce glossaire explique simplement les termes utilisés dans mon portfolio et dans
 | **GitHub** | Site web qui héberge des projets Git et permet de les partager. |
 | **Dépôt (repository)** | Dossier d'un projet suivi par Git, avec tout son historique. |
 | **DevOps** | Démarche qui rapproche les développeurs (Dev) et les administrateurs (Ops) pour livrer plus vite et plus fiablement, notamment grâce à l'automatisation. |
+| **Homelab** | Laboratoire personnel, ici entièrement en machines virtuelles, pour tester et apprendre des technologies. |
+| **Infrastructure as Code** | Décrire son infrastructure (serveurs, conteneurs, configuration) dans des fichiers de code versionnés avec Git, au lieu de tout faire à la main. |
+| **Ansible** | Outil qui configure des serveurs automatiquement : on décrit l'état voulu dans des fichiers, Ansible fait ce qu'il faut pour y arriver. |
+| **Playbook** | Fichier Ansible qui liste les tâches à appliquer sur une ou plusieurs machines. |
+| **Jinja2** | Langage de modèles utilisé par Ansible pour générer des fichiers de configuration avec des variables. |
+| **Handler** | Tâche Ansible lancée seulement si quelque chose a changé, par exemple redémarrer un service après une modification de sa configuration. |
+| **Idempotence** | Une action est idempotente si on peut la relancer sans changer le résultat : à la 2e exécution, rien n'est modifié si tout est déjà en place. |
+| **OpenTofu** | Outil libre, dérivé de Terraform, qui crée et détruit des machines ou des conteneurs à partir d'une description en code (commandes plan, apply, destroy). |
+| **Incus** | Gestionnaire de conteneurs système et de machines virtuelles sous Linux : un conteneur Incus se comporte comme un petit serveur complet. |
+| **FastAPI** | Framework Python qui permet de créer rapidement une API web. |
+| **pytest** | Outil qui lance automatiquement les tests d'un programme Python pour vérifier qu'il fonctionne. |
+| **systemd** | Gestionnaire de services de Linux : il lance les programmes au démarrage et les relance s'ils s'arrêtent. |
+| **Wiki.js** | Logiciel de wiki libre et moderne, utilisé pour rédiger et partager de la documentation technique. |
 
 ## Développement web
 
