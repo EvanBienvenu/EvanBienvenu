@@ -54,6 +54,9 @@ Ce glossaire explique simplement les termes utilisés dans mon portfolio et dans
 | **CDP** | Protocole Cisco qui permet à un équipement de découvrir ses voisins. |
 | **Ping** | Commande qui teste si un appareil répond sur le réseau. |
 | **Traceroute** | Commande qui affiche le chemin (la liste des routeurs) emprunté pour atteindre une destination. |
+| **Table de routage** | Liste des réseaux qu'un routeur connaît, avec pour chacun le chemin à prendre pour l'atteindre (commande `show ip route` sur Cisco). |
+| **Route par défaut** | Route utilisée quand aucune autre ne correspond à la destination : le routeur envoie alors le trafic vers une passerelle, souvent vers Internet. |
+| **BPDU Guard** | Protection d'un switch Cisco qui coupe un port si un autre switch y est branché sans autorisation, pour éviter les boucles réseau. |
 
 ## Systèmes
 
@@ -69,6 +72,10 @@ Ce glossaire explique simplement les termes utilisés dans mon portfolio et dans
 | **Machine virtuelle (VM)** | Ordinateur simulé par un logiciel, qui fonctionne à l'intérieur d'un vrai ordinateur. Permet de faire tourner plusieurs systèmes sur une seule machine. |
 | **HDD / SSD** | Deux types de disques de stockage : le HDD est mécanique, le SSD est électronique et bien plus rapide. |
 | **RAM** | Mémoire vive : mémoire rapide et temporaire utilisée par l'ordinateur pendant son fonctionnement. |
+| **OU (unité d'organisation)** | Dossier de l'Active Directory qui sert à ranger les utilisateurs et les ordinateurs, par service par exemple, pour leur appliquer des règles. |
+| **GPO (stratégie de groupe)** | Ensemble de règles appliquées automatiquement aux utilisateurs ou ordinateurs d'une OU : fond d'écran, droits, logiciels, mots de passe… |
+| **Partition** | Découpage d'un disque en plusieurs zones utilisées séparément. Agrandir une partition permet de donner plus de place à un système ou à une application. |
+| **Sauvegarde** | Copie de fichiers importants conservée à part, pour pouvoir les restaurer en cas de panne ou d'erreur. |
 
 ## Scripting et automatisation
 
@@ -142,7 +149,10 @@ Ce glossaire explique simplement les termes utilisés dans mon portfolio et dans
 | **FastAPI** | Framework Python qui permet de créer rapidement une API web. |
 | **pytest** | Outil qui lance automatiquement les tests d'un programme Python pour vérifier qu'il fonctionne. |
 | **systemd** | Gestionnaire de services de Linux : il lance les programmes au démarrage et les relance s'ils s'arrêtent. |
+| **Wiki / DokuWiki** | Site de documentation que toute une équipe peut modifier. DokuWiki est un logiciel de wiki ancien et très répandu, qui enregistre les pages dans des fichiers texte. |
 | **Wiki.js** | Logiciel de wiki libre et moderne, utilisé pour rédiger et partager de la documentation technique. |
+| **CI/CD** | Intégration et déploiement continus : à chaque modification du code, une chaîne automatique teste l'application puis la met en ligne. |
+| **Kubernetes** | Outil qui gère automatiquement de nombreux conteneurs sur plusieurs machines : démarrage, redémarrage en cas de panne, montée en charge. |
 
 ## Développement web
 
